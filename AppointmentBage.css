@@ -1,0 +1,274 @@
+body {
+    margin: 0;
+    direction: rtl;
+    text-align: right;
+    background-image: url('images/lavender_flowers.png'); 
+}
+
+header h1 {
+    margin: 0;
+    font-size: 4px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+nav a:hover {
+    color: #ffffff;
+    text-shadow: 2px 2px 4px rgba(8, 7, 10, 0.507);
+    transform: scale(1.1) translateY(-5px);
+}
+
+/* الهيدر */
+header {
+    background: linear-gradient(135deg, #654783, #d2cedf);
+    color: #ffffff;
+    padding: 1px 0;
+    margin: 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.349);
+    border-bottom-right-radius: 100px;
+    min-height: 50%;
+}
+
+div.header-container {
+    margin-right: 20px;
+    height: 90px;
+}
+
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+
+.logo {
+    margin-left: auto;
+    padding-left: 100px;
+}
+
+.logo img {
+    max-width: 100px;
+    height: auto;
+    transform: scaleX(-1);
+    transition: transform 0.3s ease;
+}
+
+.logo img:hover {
+    transform: scale(1.1);
+}
+
+
+nav ul {
+    display: flex;
+    gap: 4em;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 0.9em;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    text-shadow: 2px 2px 4px rgba(8, 7, 10, 0.507);
+    transform: scale(1.1) translateY(-5px);
+    transition: all 0.3s ease;
+}
+
+footer {
+    width: 100%;
+    height: auto;
+    bottom: 0;
+    background: linear-gradient(135deg, #d2cedf, #654783);
+    color: #ffffff;
+    text-shadow: 2px 2px 4px rgba(30, 21, 40, 0.5);
+    padding: 10px 0;
+    margin: 0;
+    border-top-right-radius: 100px;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin: 0 auto;
+    padding: 10px 0;
+    color: #ffffff;
+    font-size: 1em;
+}
+
+.col {
+    flex-basis: 20%;
+    padding: 5px;
+}
+
+.logoFooter {
+    width: 100px;
+    margin-bottom: 5px;
+}
+
+.space {
+    margin-bottom: 125px;
+}
+
+.row {
+    width: 85%;
+    height: 20%;
+    padding: 0;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+col h3 {
+    width: fit-content;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+ul {
+    padding-left: 0;
+}
+
+ul li {
+    list-style: none;
+    margin-bottom: 10px;
+}
+
+ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 1em;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+ul li a:hover {
+    color: #fefefe;
+    transform: translateX(5px);
+}
+
+.social-icons .fab {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 40px;
+    font-size: 20px;
+    color: #432f58;
+    background: rgb(194, 187, 220);
+    margin-right: 15px;
+    cursor: pointer;
+}
+
+.social-icons .fab:hover {
+    color: #c2bbdc;
+    background: #432f58;
+}
+
+
+.container {
+    width: 500px;
+    padding: 60px 150px;
+    background: rgba(194, 187, 220, 0.327);
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: right;
+    margin: 50px auto;
+}
+
+h1 {
+    text-align: center;
+    color: rgb(119, 88, 133);
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+    color: #774c74;
+    font-size: 20px;
+}
+
+select, input, textarea {
+    width: 103%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 2px solid #b292b8;
+    border-radius: 8px;
+    font-size: 16px;
+    background: #ffffffc5;
+    transition: 0.3s;
+}
+
+select {
+    width: 108%;
+    padding-left: 30px;
+    background: url('a1111.png') no-repeat left center, #ffffffc5;
+    background-size: 20px;
+    appearance: none;
+    border: 2px solid #b292b8;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+select:focus, input:focus, textarea:focus {
+    border-color: #7d618c;
+    box-shadow: 0px 0px 5px rgba(125, 97, 140, 0.5);
+    outline: none;
+}
+
+.btn {
+    width: 108%;
+    padding: 12px;
+    margin-top: 15px;
+    font-size: 18px;
+    background-color: #7d618c;
+    color: white;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #5a3f66;
+    border-radius: 2px;
+}
+
+
+@media (max-width: 480px) {
+    .container {
+        width: 90%;
+        padding: 20px;
+    }
+}
+
+
+
+
+
+
+
+
