@@ -2,7 +2,7 @@
 
 A role-based clinic management web application built using PHP and MySQL.
 
-## 🚀 Overview
+## Overview
 Khuzama Clinic allows doctors and patients to manage appointments and prescriptions through a secure authentication system and normalized relational database design.
 
 ## 🛠 Tech Stack
@@ -32,3 +32,9 @@ Khuzama Clinic allows doctors and patients to manage appointments and prescripti
 - Built appointment workflow logic
 - Developed prescription management
 - Implemented secure file uploads
+
+## 📷 Screenshots
+
+| 🏠 Home Page | 👤 Patient Dashboard |
+|--------------|----------------------|
+| ![](screenshots/1.JPG) | ![](screenshots/2.JPG) |
