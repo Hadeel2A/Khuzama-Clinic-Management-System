@@ -35,6 +35,6 @@ Khuzama Clinic allows doctors and patients to manage appointments and prescripti
 
 ## 📷 Screenshots
 
-| 🏠 Home Page | 👤 Patient Dashboard |
+| Home Page | Patient Dashboard |
 |--------------|----------------------|
 | ![](screenshots/1.JPG) | ![](screenshots/2.JPG) |
